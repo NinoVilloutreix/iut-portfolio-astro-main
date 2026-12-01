@@ -3,6 +3,7 @@
 
 @theme inline {
   --color-primary : var(--clr-primary);
+  --color-cream : var(--clr-cream);
   --color-water1: var(--clr-water1);
   --color-water2: var(--clr-water2);
   --color-water3: var(--clr-water3);
@@ -19,6 +20,7 @@
     --clr-primary: #FF459F;
 
     /* Neutral */
+    --clr-cream: #ecdecb;
     --clr-water1: #A3DEE4;
     --clr-water2: #69A6AD;  
     --clr-water3: #478A94;
